@@ -1,0 +1,48 @@
+# Reveres a string
+str = 'Hello'
+reverse = ""
+for rev in str:
+    reverse = rev + reverse
+print(reverse)
+
+# Odd or Even
+num = int(input('Enter a number: '))
+
+if num %2 ==0:
+    print('Even')
+else:
+    print('Odd')
+
+# Sum of all elements:
+lst = [2,3,4,5]
+sum = 0
+
+for s in lst:
+    sum = s+sum
+print('The sum of all elements is: ',sum)
+
+# To access dictionary keys and values
+
+dict = {'id':1,'name':'Raj','course':'GenAI'}
+
+for k,v in dict.items():
+    print(k,v)
+
+# Right-angled triangle star pattern
+
+n = 5
+
+for i in range(1,n+1):
+    print('*'*i)
+
+# Palindrome
+
+num ='Nun'
+n=num.lower()
+rev = ''
+for i in n:
+    rev = i+rev
+if n == rev:
+        print("Palindrome")
+else:
+        print('Not')
